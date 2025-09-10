@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Test NFT #1",
+    "description": "test 4",
+    "image": "ipfs://REPLACE_WITH_IMAGE_CID",
+    "attributes": [
+      { "trait_type": "Head", "value": "sharp" },
+      { "trait_type": "Shirt", "value": "pink Hoodie" },
+      { "trait_type": "Body", "value": "Tall" },
+      { "trait_type": "Eyes", "value": "Green" },
+      { "trait_type": "Accessory", "value": "default" }
+    ]
+  },
+  {
+    "name": "Test NFT #2",
+    "description": "test 2",
+    "image": "ipfs://REPLACE_WITH_IMAGE_CID",
+    "attributes": [
+      { "trait_type": "Head", "value": "small" },
+      { "trait_type": "Shirt", "value": "Blue Hoodie" },
+      { "trait_type": "Body", "value": "Tall" },
+      { "trait_type": "Eyes", "value": "Green" },
+      { "trait_type": "Accessory", "value": "Sunglasses" }
+    ]
+  },
+  {
+    "name": "Test NFT #3",
+    "description": "Test 3",
+    "image": "ipfs://REPLACE_WITH_IMAGE_CID",
+    "attributes": [
+      { "trait_type": "Head", "value": "Round" },
+      { "trait_type": "Shirt", "value": "yellow Hoodie" },
+      { "trait_type": "Body", "value": "short" },
+      { "trait_type": "Eyes", "value": "rainbow" },
+      { "trait_type": "Accessory", "value": "dim eyes" }
+    ]
+  }
+] 

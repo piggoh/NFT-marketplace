@@ -1,0 +1,220 @@
+/* --- THEME COLORS --- */
+:root {
+  --theme-bg-dark: #181a20;
+  --theme-bg-modal: #181a20;
+  --theme-bg-card: #181a20;
+  --theme-text: #fff;
+  --theme-blue: #0d6efd; /* Bootstrap primary/nav blue */
+}
+
+body, .bg-dark {
+  background-color: var(--theme-bg-dark) !important;
+  color: var(--theme-text) !important;
+}
+
+.card, .project-card, .launches-fixed-card {
+  background-color: var(--theme-bg-card) !important;
+  color: var(--theme-text) !important;
+  border: 1px solid #23272f;
+}
+
+.modal-content {
+  background-color: var(--theme-bg-modal) !important;
+  color: var(--theme-text) !important;
+  border: 2px solid var(--theme-blue) !important;
+  box-shadow: 0 0 0 4px var(--theme-blue) inset;
+}
+
+.navbar, .bg-primary {
+  background-color: var(--theme-blue) !important;
+}
+
+.alert-info, .alert-danger, .alert-warning, .alert {
+  background-color: var(--theme-blue) !important;
+  color: #fff !important;
+  border: none !important;
+}
+
+.btn-primary, .btn-success, .btn-outline-primary, .btn-outline-success {
+  border-radius: 0.4rem;
+}
+
+/* Utility class for blue text */
+.text-theme-blue {
+  color: var(--theme-blue) !important;
+}
+
+/* Utility class for dark card background */
+.bg-theme-dark {
+  background-color: var(--theme-bg-card) !important;
+}
+
+/* Ensure modal header/footer use dark background */
+.modal-header, .modal-footer {
+  background-color: var(--theme-bg-modal) !important;
+  color: var(--theme-text) !important;
+  border-bottom: 1px solid #23272f;
+}
+
+/* Ensure input fields and forms look good on dark */
+.form-control, .form-select {
+  background-color: #23272f !important;
+  color: #fff !important;
+  border: 1px solid #333 !important;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: #23272f !important;
+  color: #fff !important;
+  border-color: var(--theme-blue) !important;
+  box-shadow: 0 0 0 0.2rem rgba(13,110,253,.25) !important;
+}
+
+/* Placeholder text color for dark theme */
+::placeholder {
+  color: #aaa !important;
+  opacity: 1;
+}
+
+/* Remove card shadow for a flat look */
+.card, .project-card, .launches-fixed-card {
+  box-shadow: none !important;
+}
+
+/* Custom styles for NFT Marketplace */
+
+/* Card hover effects */
+.nft-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.nft-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Custom button styles */
+.btn-gradient {
+  background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  color: black;
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(45deg, #5a6fd8 0%, #6a4190 100%);
+  color: black;
+}
+
+/* Loading animation */
+.loading-spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* NFT image styling */
+.nft-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Status badges */
+.status-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+}
+
+/* Custom navbar styling */
+.navbar-brand {
+  font-size: 1.5rem;
+}
+
+/* Form styling */
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Alert styling */
+.alert {
+  border-radius: 8px;
+  border: none;
+}
+
+/* Modal styling */
+.modal-content {
+  border-radius: 12px;
+  border: none;
+}
+
+/* --- Stat Bar for Project Stats --- */
+.stat-bar {
+  display: flex;
+  justify-content: flex-start;
+  gap: 2rem;
+  background: linear-gradient(90deg, #232323cc 0%, #181a20cc 100%);
+  border-radius: 10px;
+  padding: 1rem 2rem;
+  margin-bottom: 1.5rem;
+  color: #fff;
+  font-family: inherit;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 90px;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: #b0b0b0;
+  font-weight: 600;
+  margin-bottom: 0.2em;
+}
+
+.stat-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar-nav {
+    margin-top: 1rem;
+  }
+  
+  .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5a6fd8;
+}

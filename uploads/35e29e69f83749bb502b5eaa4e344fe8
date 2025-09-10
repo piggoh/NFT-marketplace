@@ -1,0 +1,27 @@
+{
+  "name": "Test NFT #2",
+  "description": "test 2",
+  "image": "ipfs://bafkreicx6z74p57tix2keqd7wklrb5n7fwzshulqfcdvtpotr5pfgsm5ka",
+  "attributes": [
+    {
+      "trait_type": "Head",
+      "value": "small"
+    },
+    {
+      "trait_type": "Shirt",
+      "value": "Blue Hoodie"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Tall"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Sunglasses"
+    }
+  ]
+}
